@@ -1,0 +1,27 @@
+# Build artifacts & large images
+build/
+build-*/
+dist/
+chroot/
+iso_root/
+squash_root/
+.cache/
+*.iso
+*.iso.part*
+*.img
+*.qcow2
+*.squashfs
+*.log
+*.zip
+*.tar.gz
+
+# Python / C / temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.o
+*.swp
+*.bak
+*.tmp
+*~
+.DS_Store

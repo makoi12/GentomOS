@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Honeycomb DE Desktop (X11)
+Comment=Primary Liquid Glass Desktop Shell (X11)
+Exec=/usr/local/bin/start-honeycomb-x11
+TryExec=/usr/local/bin/honeycomb-shell
+Type=Application
+DesktopNames=Honeycomb;KDE

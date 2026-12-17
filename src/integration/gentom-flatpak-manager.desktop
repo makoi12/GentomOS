@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Gentom Flatpak Manager
+Comment=Install, Update, and Manage Flatpak & Flathub Apps
+Exec=/usr/local/bin/gentom-flatpak-manager %f
+Icon=system-software-install
+Terminal=false
+Categories=System;PackageManager;
+MimeType=application/vnd.flatpak;application/vnd.flatpak.ref;application/vnd.flatpak.repo;
+Keywords=flatpak;flathub;store;install;update;apps;

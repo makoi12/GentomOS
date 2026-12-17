@@ -1,0 +1,12 @@
+{
+    "KPackageStructure": "KWin/Script",
+    "KPlugin": {
+        "Authors": [{ "Name": "Honeycomb Architect" }],
+        "Description": "Window and Shortcut bridge for Honeycomb DE",
+        "Id": "honeycomb-bridge",
+        "Name": "Honeycomb Window Bridge",
+        "Version": "3.0"
+    },
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js"
+}

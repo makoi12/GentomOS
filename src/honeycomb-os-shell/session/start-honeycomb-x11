@@ -1,0 +1,51 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export XDG_CONFIG_HOME="${HOME}/.config/honeycomb-de"
+export XDG_CURRENT_DESKTOP="Honeycomb:KDE"
+export QT_QPA_PLATFORMTHEME="kde"
+export GTK_THEME="WhiteSur-Dark"
+export DESKTOP_SESSION="honeycomb-x11"
+export QT_QPA_PLATFORM="xcb"
+export GDK_BACKEND="x11"
+
+mkdir -p "${XDG_CONFIG_HOME}"
+
+# Ensure Super/Windows (Meta) key opens the Honeycomb Launcher
+if [[ -f "${XDG_CONFIG_HOME}/kwinrc" ]] && ! grep -q "\[ModifierOnlyShortcuts\]" "${XDG_CONFIG_HOME}/kwinrc"; then
+  printf '\n[ModifierOnlyShortcuts]\nMeta=org.honeycomb.Shell,/Shell,org.honeycomb.Shell,toggleLauncher\n' >> "${XDG_CONFIG_HOME}/kwinrc"
+fi
+
+if [[ ! -f "${XDG_CONFIG_HOME}/kwinrc" ]]; then
+cat << 'KWIN' > "${XDG_CONFIG_HOME}/kwinrc"
+[Compositing]
+Enabled=true
+LatencyPolicy=Low
+
+[KDE]
+AnimationDurationFactor=0.85
+
+[Plugins]
+scaleEnabled=true
+slideEnabled=true
+fadeEnabled=true
+blurEnabled=true
+translucencyEnabled=true
+honeycomb-bridgeEnabled=true
+
+[Effect-blur]
+BlurStrength=12
+NoiseStrength=2
+
+[org.kde.kdecoration2]
+library=org.kde.kwin.aurorae
+theme=__aurorae__svg__Honeycomb-Glass
+ButtonsOnLeft=
+ButtonsOnRight=IAX
+
+[ModifierOnlyShortcuts]
+Meta=org.honeycomb.Shell,/Shell,org.honeycomb.Shell,toggleLauncher
+KWIN
+fi
+
+exec dbus-run-session -- /bin/bash -c 'kwin_x11 --replace & sleep 0.6; exec /usr/local/bin/honeycomb-session-init'

@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Gentom Android 17 APK Installer
+Comment=Install Android 17 APK natively via GentomDroid
+Exec=/usr/local/bin/gentom-apk-installer %f
+Icon=package-x-generic
+MimeType=application/vnd.android.package-archive;
+NoDisplay=false
+Terminal=false
+Categories=System;PackageManager;

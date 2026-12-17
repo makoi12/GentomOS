@@ -1,0 +1,12 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Authors": [{ "Name": "GentomOS Design Team" }],
+    "Category": "Global Themes",
+    "Description": "Liquid Glass translucent frosted UI theme for KDE Plasma 6 Wayland",
+    "Id": "org.gentomos.liquidglass.desktop",
+    "License": "GPL-3.0",
+    "Name": "Liquid Glass",
+    "Version": "0.11"
+  }
+}

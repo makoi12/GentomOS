@@ -1,0 +1,15 @@
+<RCC>
+    <qresource prefix="/qml">
+        <file alias="LiquidGlass.qml">qml/LiquidGlass.qml</file>
+        <file alias="Desktop.qml">qml/Desktop.qml</file>
+        <file alias="TopBar.qml">qml/TopBar.qml</file>
+        <file alias="Dock.qml">qml/Dock.qml</file>
+        <file alias="Launcher.qml">qml/Launcher.qml</file>
+        <file alias="ControlCenter.qml">qml/ControlCenter.qml</file>
+        <file alias="CalendarDrawer.qml">qml/CalendarDrawer.qml</file>
+        <file alias="Notifications.qml">qml/Notifications.qml</file>
+    </qresource>
+    <qresource prefix="/assets">
+        <file alias="gentomos-logo.png">assets/gentomos-logo.png</file>
+    </qresource>
+</RCC>

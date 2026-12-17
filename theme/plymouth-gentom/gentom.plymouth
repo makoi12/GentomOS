@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=GentomOS
+Description=GentomOS Minimal Obsidian Liquid Glass Boot Splash
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/gentom
+ScriptFile=/usr/share/plymouth/themes/gentom/gentom.script

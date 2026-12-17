@@ -1,0 +1,29 @@
+system:
+  name: "GentomOS"
+  version: "0.21"
+  debian_suite: "trixie"
+  default_session: "plasmax11"
+
+android17:
+  engine: "gentomdroid-headless"
+  api_level: 37
+  build_id: "CP3A.260905.010"
+  codename: "CinnamonBun"
+  adb_port: 5555
+  image_dir: "/var/lib/gentomos/android17"
+  system_image: "/var/lib/gentomos/android17/system.img"
+  vendor_image: "/var/lib/gentomos/android17/vendor.img"
+  userdata_image: "/var/lib/gentomos/android17/userdata.qcow2"
+  kernel_image: "/var/lib/gentomos/android17/kernel"
+  ramdisk_image: "/var/lib/gentomos/android17/ramdisk.img"
+  gsi_filename: "aosp_x86_64-exp-CP3A.260905.010-16176746-81e37ae9.zip"
+  gsi_download_url: "https://dl.google.com/developers/android/cinnamonbun/images/gsi/aosp_x86_64-exp-CP3A.260905.010-16176746-81e37ae9.zip"
+  gsi_sha256: "81e37ae9e9280497c92fbda758b998a7dfab91ab9de000021622afa868a43b70"
+  memory: "4G"
+  cpus: 4
+
+theme:
+  name: "liquid-glass"
+  blur_radius: 28
+  panel_opacity: 0.72
+  accent_color: "#38BDF8"

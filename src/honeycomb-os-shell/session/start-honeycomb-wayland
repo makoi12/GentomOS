@@ -1,0 +1,50 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+export XDG_CONFIG_HOME="${HOME}/.config/honeycomb-de"
+export XDG_CURRENT_DESKTOP="Honeycomb:KDE"
+export QT_QPA_PLATFORMTHEME="kde"
+export GTK_THEME="WhiteSur-Dark"
+export DESKTOP_SESSION="honeycomb"
+export QT_QPA_PLATFORM="wayland"
+export GDK_BACKEND="wayland,x11"
+export MOZ_ENABLE_WAYLAND="1"
+export KWIN_DRM_NO_AMS="1"
+
+mkdir -p "${XDG_CONFIG_HOME}"
+
+# Ensure Super/Windows (Meta) key opens the Honeycomb Launcher
+if [[ -f "${XDG_CONFIG_HOME}/kwinrc" ]] && ! grep -q "\[ModifierOnlyShortcuts\]" "${XDG_CONFIG_HOME}/kwinrc"; then
+  printf '\n[ModifierOnlyShortcuts]\nMeta=org.honeycomb.Shell,/Shell,org.honeycomb.Shell,toggleLauncher\n' >> "${XDG_CONFIG_HOME}/kwinrc"
+fi
+
+if [[ ! -f "${XDG_CONFIG_HOME}/kwinrc" ]]; then
+cat << 'KWIN' > "${XDG_CONFIG_HOME}/kwinrc"
+[KDE]
+AnimationDurationFactor=0.85
+
+[Plugins]
+scaleEnabled=true
+slideEnabled=true
+fadeEnabled=true
+blurEnabled=true
+contrastEnabled=true
+magiclampEnabled=true
+honeycomb-bridgeEnabled=true
+
+[Effect-blur]
+BlurStrength=15
+NoiseStrength=2
+
+[org.kde.kdecoration2]
+library=org.kde.kwin.aurorae
+theme=__aurorae__svg__Honeycomb-Glass
+ButtonsOnLeft=
+ButtonsOnRight=IAX
+
+[ModifierOnlyShortcuts]
+Meta=org.honeycomb.Shell,/Shell,org.honeycomb.Shell,toggleLauncher
+KWIN
+fi
+
+exec dbus-run-session -- /usr/bin/kwin_wayland --xwayland --exit-with-session="/usr/local/bin/honeycomb-session-init"

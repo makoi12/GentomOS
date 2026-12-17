@@ -1,0 +1,11 @@
+[SddmGreeterTheme]
+Name=GentomOS Liquid Glass
+Description=macOS 26 Liquid Glass login theme for GentomOS & Honeycomb DE
+Author=GentomOS
+License=GPL-3.0+
+Type=sddm-theme
+Version=0.15
+MainScript=Main.qml
+ConfigFile=theme.conf
+TranslationsDirectory=translations
+QtVersion=6

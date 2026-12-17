@@ -1,0 +1,7 @@
+[Desktop Entry]
+Name=Honeycomb DE Desktop (Wayland)
+Comment=Primary Liquid Glass Desktop Shell
+Exec=/usr/local/bin/start-honeycomb-wayland
+TryExec=/usr/local/bin/honeycomb-shell
+Type=Application
+DesktopNames=Honeycomb;KDE

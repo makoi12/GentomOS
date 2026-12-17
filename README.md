@@ -1,0 +1,88 @@
+<div align="center">
+
+<img src="theme/logo/gentomos-wordmark-transparent.png" alt="GentomOS Logo" width="440" />
+
+<h3>A sleek Debian 13 Linux distribution with Liquid Glass UI, Honeycomb DE, Flathub, and integrated Android 17 support.</h3>
+
+<p>
+  <img src="https://img.shields.io/badge/Version-v0.21_Stable-FF7A1A?style=for-the-badge" alt="Version v0.21 Stable" />
+  <img src="https://img.shields.io/badge/Base-Debian_13_Trixie-A81D33?style=for-the-badge&logo=debian&logoColor=white" alt="Debian 13 Trixie" />
+  <img src="https://img.shields.io/badge/Desktop-Honeycomb_DE-38BDF8?style=for-the-badge" alt="Honeycomb DE" />
+  <img src="https://img.shields.io/badge/Display-X11_%2B_Wayland-0EA5E9?style=for-the-badge" alt="X11 + Wayland" />
+  <img src="https://img.shields.io/badge/Flatpak-Flathub_Ready-4A90E2?style=for-the-badge&logo=flatpak&logoColor=white" alt="Flathub Ready" />
+  <img src="https://img.shields.io/badge/Android-17_QPR1_Engine-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 17 Engine" />
+  <img src="https://img.shields.io/badge/AI_Assisted-Hydrogen_4-8B5CF6?style=for-the-badge" alt="Hydrogen 4" />
+</p>
+
+<p>
+  <a href="#features">Features</a> •
+  <a href="#build-from-source">Build</a> •
+  <a href="#العربية">العربية</a> •
+  <a href="#ai-development-disclosure">AI Disclosure</a>
+</p>
+
+</div>
+
+---
+
+## Features
+
+| Component | Details |
+| :--- | :--- |
+| **Desktop Shell** | **Honeycomb DE** — frosted Liquid Glass TopBar, Dock, Launcher, Control Center, Calendar Drawer, smooth animations |
+| **Icons & Cursor** | Original **Fluent-dark** icon theme + **ModestDark** cursor |
+| **Theme Engine** | **`gentom-theme-sync`** keeps Liquid Glass, GTK3/4, KDE/Dolphin, Kvantum, and Firefox visually consistent in Dark/Light mode |
+| **Settings Hub** | **`gentom-settings`** for Desktop & Lock Screen wallpapers, theme mode, accent colors, glass opacity, and dock sizing |
+| **App Store & Updater** | **`gentom-flatpak-manager`** (dark GTK3 UI) pre-configured with **Flathub** |
+| **Universal Runner** | **`gentom-run`** handles `.apk`, `.flatpak`, `.flatpakref`, `.AppImage`, `.deb`, and `ELF` binaries |
+| **Android 17 Engine** | Hidden headless **GentomDroid** runtime staged for **Android 17 QPR1 (`CP3A.260905.010`, API 37)** |
+| **Boot Splash** | Custom **Plymouth** splash with high-DPI **`[G]enTom`** wordmark |
+| **Installer** | 4-step dark Liquid Glass `yad` GUI installer with automatic live-session cleanup |
+| **System Info** | Pre-configured **`fastfetch`** with GentomOS ASCII logo and **`GentomOS v0.21 Stable`** branding |
+
+---
+
+## Build from Source
+
+```bash
+# Standard build (downloads & verifies Android 17 QPR1 AOSP x86_64 GSI)
+sudo ./build.sh
+
+# Build using a local pre-downloaded GSI zip or system.img
+sudo GENTOM_ANDROID_GSI_PATH=/path/to/aosp_x86_64-exp-CP3A.260905.010-16176746-81e37ae9.zip ./build.sh
+
+# Fast Debian-only build (skip GSI embedding)
+sudo GENTOM_SKIP_ANDROID_GSI=1 ./build.sh
+```
+
+> **Disk Space Tip:** Ensure you have at least **4–6 GB+** free disk space before building the ISO with Android 17 GSI embedded.
+
+---
+
+<div dir="rtl">
+
+## العربية
+
+**GentomOS v0.21 Stable** هي توزيعة لينكس مبنية على **Debian 13 (`trixie`)** مع واجهة **Honeycomb DE** بتصميم **Liquid Glass**، ودعم **X11 وWayland**، ومتجر ومحدّث **Flatpak / Flathub** مدمج، وتطبيق إعدادات شامل لتخصيص الثيم وخلفية سطح المكتب وشاشة القفل، ومشغّل موحّد للتطبيقات (`APK` / `Flatpak` / `AppImage` / `DEB` / `ELF`)، وشاشة إقلاع **Plymouth** بشعار **`[G]enTom`**.
+
+```bash
+sudo ./build.sh
+```
+
+</div>
+
+---
+
+## AI Development Disclosure
+
+AI-assisted development tools were used during the creation, debugging, and documentation of this project.
+- **Model used:** **Hydrogen 4**
+
+> تم استخدام أدوات ذكاء اصطناعي للمساعدة في تطوير وتصحيح وتوثيق هذا المشروع.
+> - **النموذج المستخدم:** **Hydrogen 4**
+
+---
+
+## License
+
+Custom project scripts and configurations are released by **gentom project**. Third-party open-source components (Debian, KDE Plasma, Fluent icons, ModestDark cursor, Firefox ESR, Kitty, AOSP) remain under their respective licenses.

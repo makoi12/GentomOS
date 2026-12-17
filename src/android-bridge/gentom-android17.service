@@ -1,0 +1,13 @@
+[Unit]
+Description=GentomDroid Native Android Runtime (Auto-start when image is ready)
+After=network.target
+ConditionPathExists=/var/lib/gentomos/android17/system.img
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/gentom-android-runtime
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target
