@@ -3,6 +3,7 @@
 <img src="theme/logo/gentomos-wordmark-transparent.png" alt="GentomOS Logo" width="440" />
 
 <h3>A sleek Debian 13 Linux distribution with Liquid Glass UI, Honeycomb DE, Flathub, and integrated Android 17 support.</h3>
+<p>Created by <strong>Yazeed Ammar Al-Harbi</strong> (<strong>يزيد عمار الحربي</strong>)</p>
 
 <p>
   <img src="https://img.shields.io/badge/Version-v0.21_Stable-FF7A1A?style=for-the-badge" alt="Version v0.21 Stable" />
@@ -15,6 +16,13 @@
 </p>
 
 <p>
+  <a href="https://drive.google.com/file/d/1hd7vTOj4nz0OuVJvnz0wMMbDC9BH7jK_/view?usp=drivesdk">
+    <img src="https://img.shields.io/badge/Download_ISO-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download GentomOS v0.21 ISO" />
+  </a>
+</p>
+
+<p>
+  <a href="#download">Download</a> •
   <a href="#features">Features</a> •
   <a href="#build-from-source">Build</a> •
   <a href="#العربية">العربية</a> •
@@ -22,6 +30,16 @@
 </p>
 
 </div>
+
+---
+
+## Download
+
+Download the latest bootable **GentomOS v0.21 Stable (`amd64`)** ISO image directly:
+
+- **Google Drive:** [GentomOS-v0.21-amd64.iso](https://drive.google.com/file/d/1hd7vTOj4nz0OuVJvnz0wMMbDC9BH7jK_/view?usp=drivesdk)
+
+> Flash the ISO to a USB drive using **Ventoy**, **Rufus**, or **BalenaEtcher**, or boot it directly in **VirtualBox** / **VMware** / **QEMU**.
 
 ---
 
@@ -65,6 +83,9 @@ sudo GENTOM_SKIP_ANDROID_GSI=1 ./build.sh
 
 **GentomOS v0.21 Stable** هي توزيعة لينكس مبنية على **Debian 13 (`trixie`)** مع واجهة **Honeycomb DE** بتصميم **Liquid Glass**، ودعم **X11 وWayland**، ومتجر ومحدّث **Flatpak / Flathub** مدمج، وتطبيق إعدادات شامل لتخصيص الثيم وخلفية سطح المكتب وشاشة القفل، ومشغّل موحّد للتطبيقات (`APK` / `Flatpak` / `AppImage` / `DEB` / `ELF`)، وشاشة إقلاع **Plymouth** بشعار **`[G]enTom`**.
 
+- **المطوّر وصاحب المشروع:** **يزيد عمار الحربي**
+- **تحميل ملف الآيزو المباشر (`amd64`):** [تحميل من Google Drive](https://drive.google.com/file/d/1hd7vTOj4nz0OuVJvnz0wMMbDC9BH7jK_/view?usp=drivesdk)
+
 ```bash
 sudo ./build.sh
 ```
@@ -85,4 +106,4 @@ AI-assisted development tools were used during the creation, debugging, and docu
 
 ## License
 
-Custom project scripts and configurations are released by **gentom project**. Third-party open-source components (Debian, KDE Plasma, Fluent icons, ModestDark cursor, Firefox ESR, Kitty, AOSP) remain under their respective licenses.
+Custom project scripts and configurations are created and released by **Yazeed Ammar Al-Harbi** (**يزيد عمار الحربي** — **gentom project**). Third-party open-source components (Debian, KDE Plasma, Fluent icons, ModestDark cursor, Firefox ESR, Kitty, AOSP) remain under their respective licenses.
