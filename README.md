@@ -77,18 +77,32 @@ sudo GENTOM_SKIP_ANDROID_GSI=1 ./build.sh
 
 ---
 
-<div dir="rtl">
+<div dir="rtl" align="right">
 
-## العربية
+<h2 dir="rtl" align="right">العربية</h2>
 
-**GentomOS v0.21 Stable** هي توزيعة لينكس مبنية على **Debian 13 (`trixie`)** مع واجهة **Honeycomb DE** بتصميم **Liquid Glass**، ودعم **X11 وWayland**، ومتجر ومحدّث **Flatpak / Flathub** مدمج، وتطبيق إعدادات شامل لتخصيص الثيم وخلفية سطح المكتب وشاشة القفل، ومشغّل موحّد للتطبيقات (`APK` / `Flatpak` / `AppImage` / `DEB` / `ELF`)، وشاشة إقلاع **Plymouth** بشعار **`[G]enTom`**.
+<p dir="rtl" align="right">
+‏<strong>نظام جينتوم (GentomOS v0.21 Stable)</strong> هو توزيعة لينكس مبنية على دبيان 13 (<code>trixie</code>).
+</p>
 
-- **المطوّر وصاحب المشروع:** **يزيد عمار الحربي**
-- **تحميل ملف الآيزو المباشر (`amd64`):** [تحميل من Google Drive](https://drive.google.com/file/d/1hd7vTOj4nz0OuVJvnz0wMMbDC9BH7jK_/view?usp=drivesdk)
+<ul dir="rtl" align="right">
+  <li>‏<strong>المطوّر وصاحب المشروع:</strong> يزيد عمار الحربي</li>
+  <li>‏<strong>الواجهة:</strong> <code>Honeycomb DE</code> بتصميم <code>Liquid Glass</code></li>
+  <li>‏<strong>العرض:</strong> دعم كامل لنظامي <code>X11</code> و <code>Wayland</code></li>
+  <li>‏<strong>التطبيقات:</strong> متجر ومحدّث <code>Flatpak</code> / <code>Flathub</code> مدمج</li>
+  <li>‏<strong>التخصيص:</strong> تطبيق إعدادات شامل للثيم وخلفية سطح المكتب وشاشة القفل</li>
+  <li>‏<strong>التشغيل:</strong> مشغّل موحّد لصيغ <code>APK</code> / <code>Flatpak</code> / <code>AppImage</code> / <code>DEB</code> / <code>ELF</code></li>
+  <li>‏<strong>الإقلاع:</strong> شاشة <code>Plymouth</code> بشعار <code>[G]enTom</code></li>
+  <li>‏<strong>تحميل الآيزو (<code>amd64</code>):</strong> <a href="https://drive.google.com/file/d/1hd7vTOj4nz0OuVJvnz0wMMbDC9BH7jK_/view?usp=drivesdk">تحميل مباشر من Google Drive</a></li>
+</ul>
+
+<div dir="ltr" align="left">
 
 ```bash
 sudo ./build.sh
 ```
+
+</div>
 
 </div>
 
