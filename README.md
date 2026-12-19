@@ -16,13 +16,17 @@
 </p>
 
 <p>
+  <a href="https://archive.org/details/gentomos-v021-stable">
+    <img src="https://img.shields.io/badge/Download_ISO-Internet_Archive-2B2B2B?style=for-the-badge&logo=internetarchive&logoColor=white" alt="Download GentomOS v0.21 ISO (Internet Archive)" />
+  </a>
   <a href="https://drive.google.com/file/d/1hd7vTOj4nz0OuVJvnz0wMMbDC9BH7jK_/view?usp=drivesdk">
-    <img src="https://img.shields.io/badge/Download_ISO-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Download GentomOS v0.21 ISO" />
+    <img src="https://img.shields.io/badge/Mirror-Google_Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white" alt="Mirror (Google Drive)" />
   </a>
 </p>
 
 <p>
   <a href="#download">Download</a> •
+  <a href="#screenshots">Screenshots</a> •
   <a href="#features">Features</a> •
   <a href="#build-from-source">Build</a> •
   <a href="#العربية">العربية</a> •
@@ -37,9 +41,27 @@
 
 Download the latest bootable **GentomOS v0.21 Stable (`amd64`)** ISO image directly:
 
-- **Google Drive:** [GentomOS-v0.21-amd64.iso](https://drive.google.com/file/d/1hd7vTOj4nz0OuVJvnz0wMMbDC9BH7jK_/view?usp=drivesdk)
+- **Primary (Internet Archive):** [GentomOS-v0.21-amd64.iso](https://archive.org/details/gentomos-v021-stable)
+- **Mirror (Google Drive):** [GentomOS-v0.21-amd64.iso](https://drive.google.com/file/d/1hd7vTOj4nz0OuVJvnz0wMMbDC9BH7jK_/view?usp=drivesdk)
 
 > Flash the ISO to a USB drive using **Ventoy**, **Rufus**, or **BalenaEtcher**, or boot it directly in **VirtualBox** / **VMware** / **QEMU**.
+
+---
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/dark-desktop.jpg" alt="GentomOS Dark Liquid Glass Desktop" width="49%" />
+  <img src="screenshots/fastfetch-v021.jpg" alt="GentomOS v0.21 Stable fastfetch" width="49%" />
+</p>
+<p align="center">
+  <img src="screenshots/quick-settings.jpg" alt="GentomOS Quick Settings" width="49%" />
+  <img src="screenshots/launcher.jpg" alt="GentomOS App Launcher" width="49%" />
+</p>
+<p align="center">
+  <img src="screenshots/calendar.jpg" alt="GentomOS Calendar Drawer" width="49%" />
+  <img src="screenshots/firefox.png" alt="GentomOS Firefox ESR" width="49%" />
+</p>
 
 ---
 
@@ -93,7 +115,8 @@ sudo GENTOM_SKIP_ANDROID_GSI=1 ./build.sh
   <li>‏<strong>التخصيص:</strong> تطبيق إعدادات شامل للثيم وخلفية سطح المكتب وشاشة القفل</li>
   <li>‏<strong>التشغيل:</strong> مشغّل موحّد لصيغ <code>APK</code> / <code>Flatpak</code> / <code>AppImage</code> / <code>DEB</code> / <code>ELF</code></li>
   <li>‏<strong>الإقلاع:</strong> شاشة <code>Plymouth</code> بشعار <code>[G]enTom</code></li>
-  <li>‏<strong>تحميل الآيزو (<code>amd64</code>):</strong> <a href="https://drive.google.com/file/d/1hd7vTOj4nz0OuVJvnz0wMMbDC9BH7jK_/view?usp=drivesdk">تحميل مباشر من Google Drive</a></li>
+  <li>‏<strong>تحميل الآيزو الأساسي (<code>amd64</code>):</strong> <a href="https://archive.org/details/gentomos-v021-stable">Internet Archive (مباشر)</a></li>
+  <li>‏<strong>رابط بديل (مرآة):</strong> <a href="https://drive.google.com/file/d/1hd7vTOj4nz0OuVJvnz0wMMbDC9BH7jK_/view?usp=drivesdk">Google Drive</a></li>
 </ul>
 
 <div dir="ltr" align="left">
